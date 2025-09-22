@@ -1,0 +1,12 @@
+﻿<Application x:Class="VadimKornienkoWork.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:VadimKornienkoWork"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <LinearGradientBrush x:Key="LeftGradient" StartPoint="0,0" EndPoint="1,1">
+            <GradientStop Color="#FF0F1724" Offset="0"/>
+            <GradientStop Color="#FF102A4A" Offset="1"/>
+        </LinearGradientBrush>
+    </Application.Resources>
+</Application>
